@@ -1,0 +1,31 @@
+# Generative AI Guide
+
+## 1. What is Generative AI?
+Generative AI is a branch of artificial intelligence that creates new content such as text, images, audio, video, and code. It learns patterns from large datasets and uses those patterns to generate original outputs.
+
+## 2. What are Large Language Models?
+Large Language Models (LLMs) are AI models trained on large amounts of text data. They understand and generate human-like language. Examples include GPT and other conversational AI models.
+
+## 3. What is Retrieval-Augmented Generation?
+Retrieval-Augmented Generation (RAG) is a technique that combines information retrieval with language generation. It retrieves relevant information from external documents and provides that information to a language model to generate an answer.
+
+## 4. What are Embeddings?
+Embeddings convert text into numerical vectors. These vectors represent the semantic meaning of text. Similar meanings are represented by vectors that are close to each other in vector space.
+
+## 5. What is a Vector Database?
+A vector database stores numerical embeddings and allows similarity searches. It helps retrieve document chunks that are semantically related to a user's question. FAISS is a popular library for efficient vector similarity search.
+
+## 6. What is LangChain?
+LangChain is a framework for building applications powered by language models. It provides tools for connecting LLMs, prompts, document loaders, retrievers, and memory components.
+
+## 7. What is Document Chunking?
+Document chunking is the process of splitting large documents into smaller pieces of text. Smaller chunks improve retrieval because the system can find relevant sections instead of processing an entire document.
+
+## 8. What is Conversation History?
+Conversation history stores previous user messages and AI responses. It helps a chatbot understand follow-up questions and maintain context across multiple interactions.
+
+## 9. What is FAISS?
+FAISS stands for Facebook AI Similarity Search. It is a library used to store and search vector embeddings efficiently. It helps RAG applications find relevant document chunks.
+
+## 10. What are the Benefits of RAG?
+RAG can improve answer relevance by grounding responses in external information. It allows applications to use private or updated documents without retraining the language model. It can also reduce unsupported answers when retrieval and prompting are configured correctly.
